@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard Absensi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <h2>ABSENSI 1 TRPL B</h2>
+        <ul>
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="matkul.html">Matakuliah</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="#" onclick="tampilModalKeluar()">Keluar</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <div class="card">
+            <h1>Absensi Kehadiran Mahasiswa</h1>
+            <p style="margin-top: 15px; margin-bottom: 5px;">Dosen Wali: <strong>Muhammad Setya Pratama , S.E., M.Si.</strong></p>
+            <hr style="margin:15px 0">
+            <label>Matkul: </label>
+            <select id="selMatkul" style="padding:5px"></select>
+        </div>
+        
+        <div style="display: flex; gap: 15px; margin-bottom: 28px;">
+    
+        <div class="card" style="flex: 1; text-align: center; border-top: 5px solid #003366; margin-bottom: 0;">
+            <h4 style="color: #666; font-size: 0.8rem;">MASUK</h4>
+            <h2 id="countMasuk" style="color: #003366;">0</h2>
+        </div>
+
+        <div class="card" style="flex: 1; text-align: center; border-top: 5px solid #003366; margin-bottom: 0;">
+            <h4 style="color: #666; font-size: 0.8rem;">IZIN</h4>
+            <h2 id="countIzin" style="color: #003366;">0</h2>
+        </div>
+
+        <div class="card" style="flex: 1; text-align: center; border-top: 5px solid #003366; margin-bottom: 0;">
+            <h4 style="color: #666; font-size: 0.8rem;">SAKIT</h4>
+            <h2 id="countSakit" style="color: #003366;">0</h2>
+        </div>
+
+        <div class="card" style="flex: 1; text-align: center; border-top: 5px solid #003366; margin-bottom: 0;">
+            <h4 style="color: #666; font-size: 0.8rem;">ALPA</h4>
+            <h2 id="countAlpa" style="color: #003366;">0</h2>
+        </div>
+
+        </div>
+
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th><th>Nama</th><th>NIM</th><th>Absen</th>
+                </tr>
+            </thead>
+            <tbody id="listSiswa"></tbody>
+        </table>
+
+
+    </main>
+
+    <div id="modalKeluar" class="modal-overlay">
+        <div class="modal-box">
+            <h3>Anda Yakin Ingin Keluar?</h3>
+            <div class="modal-btns">
+                <button class="btn-ya" onclick="logoutSekarang()">Ya, Keluar</button>
+                <button class="btn-batal" onclick="tutupModal()">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="dasboard.js">
+</script>
+</body>
+
+</html>
+

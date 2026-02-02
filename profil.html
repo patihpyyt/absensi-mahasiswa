@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profil Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <h2>ABSENSI 1 TRPL B</h2>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="matkul.html">Matakuliah</a></li>
+            <li><a href="profil.html" class="active">Profil</a></li>
+            <li><a href="#" onclick="tampilModalKeluar()">Keluar</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <div class="card" id="profilBox"></div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Matakuliah</th>
+                    <th>Dosen</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="rekapBox"></tbody>
+        </table>
+    </main>
+
+    <div id="modalKeluar" class="modal-overlay">
+        <div class="modal-box">
+            <h3>Yakin Ingin Keluar?</h3>
+            <div class="modal-btns">
+                <button class="btn-ya" onclick="logoutSekarang()">Ya, Keluar</button>
+                <button class="btn-batal" onclick="tutupModal()">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    
+    <script src="prfil.js">
+    </script>
+</body>
+</html>
